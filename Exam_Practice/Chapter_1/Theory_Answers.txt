@@ -1,0 +1,280 @@
+1. Different Data Types in Python
+
+Python provides several built-in data types to store different kinds of data.
+
+(i) Numeric types:
+   - int: Stores whole numbers.
+     Example: a = 10
+   - float: Stores decimal numbers.
+     Example: b = 10.5
+   - complex: Stores real and imaginary parts.
+     Example: c = 2 + 3j
+
+(ii) Sequence types:
+   - str: Stores text.
+     Example: name = "Python"
+   - list: Stores ordered and changeable elements.
+     Example: numbers = [10, 20, 30]
+   - tuple: Stores ordered and unchangeable elements.
+     Example: point = (10, 20)
+
+(iii) Set: Stores unique and unordered elements.
+     Example: values = {10, 20, 30}
+
+(iv) Dictionary: Stores data in key-value pairs.
+     Example: student = {"name": "Ram", "age": 20}
+
+(v) Boolean: Stores True or False.
+     Example: result = True
+
+(vi) NoneType: Represents no value.
+     Example: data = None
+
+
+2. Types of Operators in Python
+
+Operators perform operations on variables and values.
+
+(i) Arithmetic operators: Perform mathematical operations.
+     Operators: +, -, *, /, %, //, **
+     Example: 10 + 5 gives 15
+
+(ii) Comparison operators: Compare two values and return True or False.
+     Operators: ==, !=, >, <, >=, <=
+     Example: 10 > 5 gives True
+
+(iii) Logical operators: Combine conditions.
+     Operators: and, or, not
+     Example: (10 > 5) and (5 > 2) gives True
+
+(iv) Assignment operators: Assign or update values.
+     Operators: =, +=, -=, *=, /=, %=, //=
+     Example: x = 10
+
+(v) Bitwise operators: Perform operations on binary values.
+     Operators: &, |, ^, ~, <<, >>
+     Example: 5 & 3 gives 1
+
+(vi) Membership operators: Check whether a value exists in a sequence.
+     Operators: in, not in
+     Example: 20 in [10, 20, 30] gives True
+
+(vii) Identity operators: Check whether two variables refer to the same object.
+     Operators: is, is not
+     Example: x is y
+
+
+3. Keywords, Identifiers and Literals
+
+(i) Keywords:
+Keywords are reserved words with special meanings in Python. They cannot be used as variable names.
+
+Examples: if, else, for, while, break, continue, pass, def, class, return
+
+(ii) Identifiers:
+Identifiers are names used to identify variables, functions, classes or objects.
+
+Rules:
+   - An identifier can contain letters, digits and underscore.
+   - It cannot start with a digit.
+   - It cannot be a Python keyword.
+   - It is case-sensitive.
+
+Example:
+student_name = "Ram"
+
+Here, student_name is an identifier.
+
+(iii) Literals:
+Literals are fixed values written directly in a program.
+
+Examples:
+   - Integer literal: 10
+   - Float literal: 10.5
+   - String literal: "Python"
+   - Boolean literal: True
+   - None literal: None
+
+
+4. Difference between for Loop and while Loop
+
+(i) for loop:
+   - It is used when the number of iterations is known.
+   - It automatically iterates over a sequence or range.
+   - Example:
+     for i in range(1, 6):
+         print(i)
+
+(ii) while loop:
+   - It is used when iterations depend on a condition.
+   - The condition is checked before every iteration.
+   - Example:
+     i = 1
+     while i <= 5:
+         print(i)
+         i = i + 1
+
+Difference:
+   - for loop is generally used for a known number of iterations.
+   - while loop is generally used when the number of iterations is not known.
+   - for loop uses an iterable or range.
+   - while loop continues until its condition becomes False.
+
+
+5. break, continue and pass Statements
+
+(i) break:
+The break statement terminates the loop immediately.
+
+Example:
+for i in range(1, 6):
+    if i == 3:
+        break
+    print(i)
+
+Output:
+1
+2
+
+(ii) continue:
+The continue statement skips the remaining statements in the current iteration and moves to the next iteration.
+
+Example:
+for i in range(1, 6):
+    if i == 3:
+        continue
+    print(i)
+
+Output:
+1
+2
+4
+5
+
+(iii) pass:
+The pass statement does nothing. It is used as a placeholder when a statement is syntactically required.
+
+Example:
+for i in range(5):
+    pass
+
+It can also be used with an empty function or class.
+
+
+6. Conditional Statements
+
+Conditional statements execute statements based on whether a condition is True or False.
+
+(i) if statement:
+Executes a block only when the condition is True.
+
+Example:
+number = 10
+if number > 0:
+    print("Positive")
+
+(ii) if-else statement:
+Executes one block when the condition is True and another block when it is False.
+
+Example:
+number = -5
+if number >= 0:
+    print("Positive")
+else:
+    print("Negative")
+
+(iii) if-elif-else statement:
+Checks multiple conditions in sequence.
+
+Example:
+marks = 75
+if marks >= 75:
+    print("Distinction")
+elif marks >= 40:
+    print("Pass")
+else:
+    print("Fail")
+
+
+7. List, Tuple, Set and Dictionary
+
+(i) List:
+   - Ordered collection
+   - Mutable, so elements can be changed
+   - Allows duplicate elements
+   - Example: numbers = [10, 20, 30, 20]
+
+(ii) Tuple:
+   - Ordered collection
+   - Immutable, so elements cannot be changed
+   - Allows duplicate elements
+   - Example: point = (10, 20)
+
+(iii) Set:
+   - Unordered collection
+   - Mutable
+   - Does not allow duplicate elements
+   - Example: values = {10, 20, 30}
+
+(iv) Dictionary:
+   - Ordered collection of key-value pairs
+   - Mutable
+   - Keys must be unique
+   - Example: student = {"name": "Ram", "age": 20}
+
+
+8. range() Function
+
+The range() function generates a sequence of integers. It is commonly used with loops.
+
+Syntax:
+range(start, stop, step)
+
+Here, start is included, stop is excluded, and step is the difference between numbers.
+
+(i) range(stop):
+Example:
+for i in range(5):
+    print(i)
+
+Output:
+0
+1
+2
+3
+4
+
+(ii) range(start, stop):
+Example:
+for i in range(2, 6):
+    print(i)
+
+Output:
+2
+3
+4
+5
+
+(iii) range(start, stop, step):
+Example:
+for i in range(1, 10, 2):
+    print(i)
+
+Output:
+1
+3
+5
+7
+9
+
+(iv) Reverse range:
+Example:
+for i in range(5, 0, -1):
+    print(i)
+
+Output:
+5
+4
+3
+2
+1
