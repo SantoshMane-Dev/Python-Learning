@@ -1,0 +1,55 @@
+Steps to Create a Django Application
+
+1. Install Django:
+   pip install django
+
+2. Create a project:
+   django-admin startproject college
+
+3. Enter the project directory:
+   cd college
+
+4. Create an application:
+   python manage.py startapp registration
+
+5. Add the application name to college/settings.py:
+   INSTALLED_APPS = [
+       'registration',
+   ]
+
+6. Define a view in registration/views.py:
+   from django.shortcuts import render
+
+   def register(request):
+       if request.method == "POST":
+           name = request.POST.get("name")
+           course = request.POST.get("course")
+           return render(request, "registration/success.html", {
+               "name": name,
+               "course": course
+           })
+       return render(request, "registration/register.html")
+
+7. Create registration/urls.py:
+   from django.urls import path
+   from . import views
+
+   urlpatterns = [
+       path("", views.register, name="register"),
+   ]
+
+8. Add the application URL to college/urls.py:
+   from django.urls import include, path
+
+   urlpatterns = [
+       path("register/", include("registration.urls")),
+   ]
+
+9. Run migrations:
+   python manage.py migrate
+
+10. Start the development server:
+    python manage.py runserver
+
+11. Open in the browser:
+    http://127.0.0.1:8000/register/

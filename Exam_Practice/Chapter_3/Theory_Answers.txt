@@ -1,0 +1,210 @@
+1. Inheritance
+
+Inheritance allows a class to acquire the properties and methods of another class. The existing class is called the base or parent class, and the new class is called the derived or child class.
+
+Example:
+class Person:
+    def show_name(self):
+        print("Student")
+
+class Student(Person):
+    pass
+
+student = Student()
+student.show_name()
+
+Types of inheritance:
+
+(i) Single inheritance:
+One derived class inherits from one base class.
+
+class A:
+    pass
+class B(A):
+    pass
+
+(ii) Multiple inheritance:
+One derived class inherits from more than one base class.
+
+class A:
+    pass
+class B:
+    pass
+class C(A, B):
+    pass
+
+(iii) Multilevel inheritance:
+A class is derived from a derived class.
+
+class A:
+    pass
+class B(A):
+    pass
+class C(B):
+    pass
+
+(iv) Hierarchical inheritance:
+Multiple derived classes inherit from one base class.
+
+class A:
+    pass
+class B(A):
+    pass
+class C(A):
+    pass
+
+Inheritance provides code reusability and supports polymorphism.
+
+
+2. Operator Overloading
+
+Operator overloading allows operators such as +, -, * and == to perform class-specific operations. Python uses special methods called magic or dunder methods.
+
+Example:
+class Number:
+    def __init__(self, value):
+        self.value = value
+
+    def __add__(self, other):
+        return Number(self.value + other.value)
+
+    def __str__(self):
+        return str(self.value)
+
+number1 = Number(10)
+number2 = Number(20)
+print(number1 + number2)
+
+Here, + calls __add__(). The method combines the values of both objects and returns a new object.
+
+
+3. Multithreading and Synchronization
+
+Multithreading allows a process to execute multiple threads at the same time. A thread is the smallest unit of execution. Threads help execute independent tasks concurrently.
+
+Example:
+import threading
+
+def display():
+    print("Thread is running")
+
+thread = threading.Thread(target=display)
+thread.start()
+thread.join()
+
+Synchronization controls access to shared resources by multiple threads. Without synchronization, threads may change shared data inconsistently.
+
+Lock example:
+import threading
+
+lock = threading.Lock()
+
+def process():
+    with lock:
+        print("Shared resource is accessed")
+
+The lock ensures that only one thread enters the critical section at a time. Methods such as start(), join() and Lock() are provided by the threading module.
+
+
+4. Constructor and Destructor
+
+A constructor is a special method that is executed automatically when an object is created. Python uses __init__() as a constructor.
+
+Example:
+class Student:
+    def __init__(self, name):
+        self.name = name
+
+A destructor executes automatically when an object is destroyed or goes out of scope. Python uses __del__() as a destructor.
+
+Example:
+def __del__(self):
+    print("Object destroyed")
+
+Constructors initialize object attributes, while destructors perform cleanup operations.
+
+
+5. Method Overriding
+
+Method overriding occurs when a child class provides a new implementation of a method that is already defined in the parent class.
+
+Example:
+class Parent:
+    def display(self):
+        print("Parent method")
+
+class Child(Parent):
+    def display(self):
+        print("Child method")
+
+Child().display()
+
+The child class method replaces the parent class method for that object.
+
+
+6. Static Method and Class Method
+
+A static method does not use an instance or class state. It is declared using @staticmethod.
+
+Example:
+class MathOperation:
+    @staticmethod
+    def add(a, b):
+        return a + b
+
+print(MathOperation.add(10, 20))
+
+A class method receives the class as the first argument. It is declared using @classmethod.
+
+Example:
+class Student:
+    school = "ABC School"
+
+    @classmethod
+    def display_school(cls):
+        print(cls.school)
+
+Student.display_school()
+
+
+7. Regular Expressions
+
+A regular expression is a pattern used to search, match or replace text. Python provides the re module for regular expression operations.
+
+Common functions:
+
+(i) re.match(pattern, string):
+Checks the pattern at the beginning of the string.
+
+(ii) re.search(pattern, string):
+Searches for the pattern anywhere in the string.
+
+(iii) re.findall(pattern, string):
+Returns all matching substrings in a list.
+
+(iv) re.sub(pattern, replacement, string):
+Replaces matched text.
+
+Example:
+import re
+
+text = "My mobile number is 9876543210"
+
+result = re.findall(r"\d+", text)
+print(result)
+
+Output:
+['9876543210']
+
+Common pattern symbols:
+
+(i) [a-z]: One lowercase letter.
+(ii) [A-Z]: One uppercase letter.
+(iii) [0-9] or \d: One digit.
+(iv) \w: One word character.
+(v) +: One or more occurrences.
+(vi) *: Zero or more occurrences.
+(vii) ^: Beginning of a string.
+(viii) $: End of a string.
+
+Regular expressions are used for validation of email addresses, mobile numbers, passwords and usernames.

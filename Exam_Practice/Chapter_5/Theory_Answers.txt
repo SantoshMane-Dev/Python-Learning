@@ -1,0 +1,125 @@
+1. Django Template
+
+A Django template is an HTML file that defines the presentation layer of a Django application. It can contain HTML, CSS, JavaScript and Django template tags.
+
+Purpose:
+
+(i) Separates presentation from application logic.
+(ii) Displays data passed from a view.
+(iii) Supports variables, loops and conditions.
+(iv) Provides template inheritance for reusable layouts.
+
+Student registration template example:
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+<body>
+    <form method="post">
+        {% csrf_token %}
+        <label>Name:</label>
+        <input type="text" name="name">
+        <label>Course:</label>
+        <input type="text" name="course">
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
+
+
+2. Request-Response Cycle
+
+The Django request-response cycle describes how a request is processed:
+
+(i) A browser sends an HTTP request to the Django server.
+(ii) Django loads settings and determines the URL.
+(iii) URLs are matched in the project's urls.py file.
+(iv) The matched view receives the request.
+(v) The view processes data and may access models or forms.
+(vi) The view sends a response, often by rendering a template.
+(vii) Django returns the HTTP response to the browser.
+
+Example:
+User requests /register/
+-> URL configuration matches register
+-> register view executes
+-> register.html template is rendered
+-> HTML response is returned
+
+
+3. APIView
+
+APIView is a Django REST Framework class used to create API endpoints. It represents an HTTP method with a separate method such as get(), post(), put() or delete().
+
+Example:
+from rest_framework.views import APIView
+from rest_framework.response import Response
+from rest_framework import status
+
+class StudentAPI(APIView):
+    def get(self, request):
+        return Response({"message": "Student list"})
+
+    def post(self, request):
+        return Response(
+            {"message": "Student created"},
+            status=status.HTTP_201_CREATED
+        )
+
+GET requests call get(), while POST requests call post(). APIView provides authentication, permissions, parsing and content negotiation.
+
+
+4. Django MVT Architecture
+
+Django follows the Model-View-Template architecture.
+
+Model:
+Handles data and database operations.
+
+View:
+Contains application logic and processes the request.
+
+Template:
+Displays data in the browser using HTML.
+
+Diagram:
+
+Browser
+   |
+   | HTTP Request
+   v
+URL Configuration
+   |
+   v
+View
+   |------> Model ------> Database
+   |
+   v
+Template
+   |
+   v
+HTTP Response
+
+The URL maps the request to a view. The view uses the model to retrieve or update data and renders a template to produce the response.
+
+
+5. Django Project and Django Application
+
+A Django project is the complete website configuration. It contains settings, URL routing, database configuration and multiple applications.
+
+Example:
+django-admin startproject college
+
+A Django application is a reusable module that performs a specific function, such as registration or student management.
+
+Example:
+python manage.py startapp registration
+
+Difference:
+
+(i) A project is the complete web application.
+(ii) An application is a component inside the project.
+(iii) One project can contain multiple applications.
+(iv) Applications can be reused in different projects.

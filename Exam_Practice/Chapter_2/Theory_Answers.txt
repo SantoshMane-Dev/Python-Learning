@@ -1,0 +1,111 @@
+1. Decorators
+
+A decorator is a function that accepts another function, extends or modifies its behaviour, and returns a function. Decorators use the nested function and closure concepts.
+
+Example:
+def decorator(function):
+    def wrapper():
+        print("Before function call")
+        function()
+        print("After function call")
+    return wrapper
+
+@decorator
+def display():
+    print("Hello")
+
+display()
+
+The @decorator statement passes display() to decorator(). The wrapper() function is executed instead of the original function.
+
+
+2. Generators
+
+A generator is a function that returns values one at a time using the yield keyword. It pauses execution when yield is executed and resumes from that point when next() is called.
+
+Example:
+def number_generator():
+    yield 1
+    yield 2
+    yield 3
+
+numbers = number_generator()
+print(next(numbers))
+print(next(numbers))
+
+Generators save memory because values are generated as required instead of storing all values in a list. Repeated yield statements create a sequence of values.
+
+
+3. Functions of the math Module
+
+The math module provides mathematical functions.
+
+(i) math.sqrt(x):
+Returns the square root of x.
+Example: math.sqrt(25) returns 5.0
+
+(ii) math.pow(x, y):
+Returns x raised to the power y.
+Example: math.pow(2, 3) returns 8.0
+
+(iii) math.factorial(x):
+Returns the factorial of a non-negative integer.
+Example: math.factorial(5) returns 120
+
+(iv) math.ceil(x):
+Returns the smallest integer greater than or equal to x.
+Example: math.ceil(4.2) returns 5
+
+Other commonly used functions are floor(), fabs(), sin(), cos(), pi and e.
+
+
+4. Exception Handling
+
+Exception handling is used to handle runtime errors and prevent the program from terminating unexpectedly.
+
+try:
+    number1 = int(input("Enter first number: "))
+    number2 = int(input("Enter second number: "))
+    result = number1 / number2
+except ZeroDivisionError:
+    print("Division by zero is not allowed.")
+except ValueError:
+    print("Please enter integer values.")
+else:
+    print("Result:", result)
+finally:
+    print("Program execution completed.")
+
+   - try contains code that may cause an exception.
+   - except handles a specified exception.
+   - else executes only if no exception occurs.
+   - finally executes whether an exception occurs or not.
+
+
+5. Modules and Packages
+
+A module is a Python file containing variables, functions and classes.
+
+Example module:
+def add(a, b):
+    return a + b
+
+Import and use:
+import calculator
+print(calculator.add(10, 20))
+
+Functions can also be imported using:
+from calculator import add
+
+A package is a collection of related modules stored in a directory. It contains an __init__.py file.
+
+Example structure:
+mathoperations/
+    __init__.py
+    addition.py
+    subtraction.py
+
+Import example:
+from mathoperations import addition
+
+Modules and packages provide reusability, organization and separation of code.

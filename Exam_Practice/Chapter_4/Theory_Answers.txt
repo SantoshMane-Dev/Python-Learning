@@ -1,0 +1,107 @@
+1. MongoDB
+
+MongoDB is a NoSQL, document-oriented database used to store data in JSON-like documents. It is designed for high performance, flexibility and scalability.
+
+Features:
+
+(i) Document model: Data is stored in BSON documents containing key-value pairs.
+(ii) Schema flexibility: Different documents in a collection can have different fields.
+(iii) Horizontal scaling: Supports scaling through sharding.
+(iv) High availability: Supports replication.
+(v) Indexing: Improves query speed.
+(vi) Powerful queries: Supports filtering, sorting and aggregation.
+
+
+2. CRUD Operations
+
+CRUD means Create, Read, Update and Delete.
+
+Create:
+db.students.insertOne({name: "Ram", age: 20})
+
+Read:
+db.students.find({age: 20})
+
+Update:
+db.students.updateOne(
+    {name: "Ram"},
+    {$set: {age: 21}}
+)
+
+Delete:
+db.students.deleteOne({name: "Ram"})
+
+These operations allow records to be inserted, retrieved, modified and removed.
+
+
+3. Database, Collection and Document
+
+A database is a container for collections.
+
+A collection is a group of MongoDB documents, similar to a table in SQL.
+
+A document is a JSON-like record stored using BSON key-value pairs.
+
+Example:
+Database: school
+Collection: students
+Document:
+{
+    name: "Ram",
+    age: 20,
+    course: "BCA"
+}
+
+
+4. MongoDB Query Operators
+
+MongoDB provides operators for filtering and comparing data.
+
+(i) Comparison operators:
+$eq, $ne, $gt, $gte, $lt, $lte
+
+Example:
+db.students.find({age: {$gte: 18}})
+
+(ii) Logical operators:
+$and, $or, $not, $nor
+
+Example:
+db.students.find({
+    $and: [
+        {age: {$gte: 18}},
+        {course: "BCA"}
+    ]
+})
+
+(iii) Element operators:
+$exists, $type
+
+(iv) Array operators:
+$in, $nin, $all
+
+Example:
+db.students.find({course: {$in: ["BCA", "BBA"]}})
+
+
+5. Sorting, Limiting and Filtering
+
+Filtering retrieves documents that satisfy a condition.
+
+Example:
+db.students.find({course: "BCA"})
+
+Sorting arranges documents by a field. Use 1 for ascending and -1 for descending.
+
+Example:
+db.students.find().sort({age: -1})
+
+Limiting restricts the number of returned documents.
+
+Example:
+db.students.find().sort({age: -1}).limit(3)
+
+Combined example:
+db.students.find({course: "BCA"}).sort({age: -1}).limit(5)
+
+This returns the top five BCA students in descending age order.
