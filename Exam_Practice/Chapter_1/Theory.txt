@@ -1,0 +1,97 @@
+Python – Q1 Preparation
+
+A. Practical Questions
+1. Write a Python program to check Armstrong number.
+2. Write a Python program to swap two numbers in a list.
+3. Write a Python program to add two matrices using lists.
+4. Write Python code to perform dictionary operations:
+   - Create dictionary
+   - Access elements
+   - Add and delete items
+   - Sort dictionary
+   - Merge two dictionaries
+5. Write a Python program to check prime number.
+6. Write a Python program to check palindrome number.
+7. Write a Python program to find factorial using a loop.
+8. Write a Python program to generate Fibonacci series.
+9. Write a Python program to find the largest element in a list.
+10. Write a Python program to reverse a number.
+11. Write a Python program to find the sum of digits.
+12. Write a Python program to remove duplicate elements from a list.
+13. Write a Python program to sort a list.
+14. Write a Python program to count vowels in a string.
+B. Theory Questions
+1. Explain different data types in Python with examples.
+2. Explain different types of operators in Python.
+3. Explain keywords, identifiers and literals.
+4. Differentiate between for loop and while loop.
+5. Explain break, continue and pass statements.
+6. Explain conditional statements with examples.
+7. Explain list, tuple, set and dictionary.
+8. Explain range() function with examples.
+
+python - Q2 Preparation
+
+Practical Questions
+1. Write a Python program to convert temperatures of 10 cities into Fahrenheit using lambda and map(). (5 marks)
+2. Write a Python program to compare a number using a user-defined exception (larger, smaller or equal). (5 marks)
+Theory Questions
+3. Explain Decorators and Generators with examples. (4 marks)
+4. Explain any four functions of the math module. (4 marks)
+Next Priority
+5. Explain Exception Handling with an example (try, except, else, finally).
+6. Explain Modules and Packages with examples.
+
+python - Q3 Preparation
+
+Practical Questions
+1. Write a Python program to calculate employee gross salary using Inheritance. (5 marks)
+2. Write a Python program to create an Abstract Class and display student details. (5 marks)
+3. Write a Python program to demonstrate Operator Overloading. (4 marks)
+Theory Questions
+4. Explain Inheritance and its types with examples.
+5. Explain Operator Overloading with an example.
+6. Explain Multithreading and Synchronization with an example.
+Next Priority
+7. Explain Constructor and Destructor in Python.
+8. Explain Method Overriding with an example.
+9. Explain Static Method and Class Method.
+10. Explain Regular Expressions and their uses.
+
+python - Q4 Preparation
+
+Practical Questions
+
+1. Write a Python program to create Employee_info collection, insert 5 documents and perform the following operations:
+- Find employees with salary between 30,000 and 50,000.
+- Update Anita's department.
+- Display top 3 employees by salary.
+- Find the highest salary.
+- Display HR department employees.
+- Sort salary in descending order.
+2. Write a Python program to create Patient_info collection, insert 5 documents and perform the following operations:
+- Find patients with bill amount between 20,000 and 50,000.
+- Update Rohit's disease.
+- Display top 5 patients by bill amount.
+- Find the highest bill.
+- Display Diabetes patients.
+- Sort bill amount in descending order.
+Next Priority
+Theory Questions
+3. Explain MongoDB and its features.
+4. Explain CRUD operations in MongoDB with examples.
+5. Explain MongoDB database, collection and document.
+6. Explain different MongoDB query operators.
+7. Explain sorting, limiting and filtering documents.
+
+python -  Q5 Preparation
+
+Practical / 5 Marks
+1. Write steps and code to create a Django Application.
+2. Explain the purpose of Django Template. Design a Django Template for student registration to course.
+Theory / 4 Marks
+3. Explain the Request-Response Cycle in Django.
+4. Explain APIView in Django REST Framework.
+Priority 2 – Prepare Next
+5. Explain Django MVT Architecture with a diagram.
+6. Explain Django Project and Django Application.
